@@ -1,0 +1,30 @@
+Lunatic local multi-language update
+
+Scope: decompilation of bytecode that you own or are authorized to inspect.
+No backdoor, server dump, ServerStorage/ServerScriptService extraction, or uploaded game script is included.
+
+Supported local adapters:
+- Lua 5.0, 5.1, 5.2, 5.3, and 5.4 through unluac; debug metadata is required.
+- LuaJIT 2.0 and 2.1 through LJD; unstripped dumps are required.
+- Existing Luau path through the installed LunaUX/Luacid engines.
+- Lua 4.0 is recognized but disabled after behavioral failures.
+- Stripped standard Lua/LuaJIT inputs are rejected rather than returning known-bad output.
+
+Installation:
+1. Extract this ZIP into the existing lunatic project directory, preserving paths.
+2. Keep the existing engine/runtime files needed by your Luau installation.
+3. Run: python server.py
+4. Open the local preview on port 8000 and select Auto / per-dialect adapter.
+
+For the Roblox client, set Backend="lunatic" and BaseURL to a reachable backend.
+GitHub raw hosting does not execute the native engines, and no GitHub push was performed.
+
+Verification performed:
+- 42 accepted synthetic debug-info cases matched authored runtime stdout.
+- 54 stripped/disabled cases were rejected.
+- 38 routing/resource/protocol checks and 23 mocked client checks passed.
+- Official Luau parser accepted the client and loader.
+- Restarted local HTTP routes passed for Lua 5.1, Lua 5.4, LuaJIT 2.0/2.1, and Luau.
+
+Exact Oracle-style reconstruction of arbitrary game scripts is not guaranteed.
+Missing names, comments, debug information, and engine-specific reconstruction differences remain limitations.
