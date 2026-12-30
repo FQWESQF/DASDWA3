@@ -1,0 +1,1 @@
+local f=assert(loadfile(arg[1]));local o=assert(io.open(arg[2],"wb"));o:write(string.dump(f));o:close()
