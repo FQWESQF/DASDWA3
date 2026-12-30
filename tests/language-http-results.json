@@ -1,0 +1,58 @@
+[
+  {
+    "dialect": "lua50",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "unluac",
+    "elapsed": 203
+  },
+  {
+    "dialect": "lua51",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "unluac",
+    "elapsed": 198
+  },
+  {
+    "dialect": "lua52",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "unluac",
+    "elapsed": 198
+  },
+  {
+    "dialect": "lua53",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "unluac",
+    "elapsed": 198
+  },
+  {
+    "dialect": "lua54",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "unluac",
+    "elapsed": 200
+  },
+  {
+    "dialect": "luajit20",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "LJD",
+    "elapsed": 202
+  },
+  {
+    "dialect": "luajit21",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "LJD",
+    "elapsed": 197
+  },
+  {
+    "dialect": "luau",
+    "ok": true,
+    "syntaxValidated": true,
+    "selectedEngine": "lunaux",
+    "elapsed": 404
+  }
+]

@@ -1,0 +1,761 @@
+{
+  "method": "96 service cases after fail-closed gates (Lua 4.0 disabled; stripped Lua/LuaJIT rejected). The API never executes uploaded source/bytecode. This test alone executes authored fixtures and reconstructed source in the matching runtime and compares stdout. No universal semantic proof or Oracle equivalence claim.",
+  "results": [
+    {
+      "dialect": "lua40",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Lua 4.0 recognized but disabled after behavioral regressions in the candidate engine"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 2): Lunatic unluac guard: Stripped Lua bytecode disabled: behavioral regressions found in this engine; debug metadata required\n"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "error": "Stripped LuaJIT bytecode disabled after behavioral regressions; debug metadata required"
+    }
+  ]
+}

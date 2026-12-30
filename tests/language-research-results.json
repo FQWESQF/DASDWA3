@@ -1,0 +1,877 @@
+{
+  "method": "96 original synthetic compiled-fixture cases. The API never executes uploaded source/bytecode. This test alone executes authored fixtures and reconstructed source in the matching runtime and compares stdout. No universal semantic proof or Oracle equivalence claim.",
+  "results": [
+    {
+      "dialect": "lua40",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "sameObservableOutput": false,
+      "originalOutput": "42\n",
+      "recoveredOutput": "nil\n"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": false,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "error": "Language engine failed (exit 1): error: attempt to compare nil with number\nstack traceback:\n   1:  main of file `...p/lunatic-language-tests-ur7hf6zm/recovered.lua' at line 8\n"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit -6): terminate called after throwing an instance of 'std::bad_variant_access'\n  what():  std::get: wrong index for variant\n"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": false,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "error": "Language engine failed (exit 1): error: attempt to call global `local_0' (a nil value)\nstack traceback:\n   1:  main of file `...p/lunatic-language-tests-ur7hf6zm/recovered.lua' at line 3\n"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": false,
+      "error": "Language engine failed (exit 1): error: <name> or `[' expected;\n  last token read: `6' at line 1 in file `<temporary>/tables.lua'\nerror: unable to recover; exiting\n\n"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit 1): error: <name> or `[' expected;\n  last token read: `6' at line 1 in file `<temporary>/tables.lua'\nerror: unable to recover; exiting\n\n"
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": false,
+      "error": "Language engine failed (exit -11): "
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "error": "Language engine failed (exit -11): "
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua40",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "syntaxValidated": true,
+      "selectedEngine": "lua4dec",
+      "error": "Language engine failed (exit 1): error: attempt to call global `local_1' (a nil value)\nstack traceback:\n   1:  main of file `...p/lunatic-language-tests-ur7hf6zm/recovered.lua' at line 4\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": false,
+      "originalOutput": "negative\tzero\tpositive\n",
+      "recoveredOutput": "negative\tzero\tpositive\tnil\n"
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua50",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": false,
+      "originalOutput": "negative\tzero\tpositive\n",
+      "recoveredOutput": "negative\tzero\tpositive\tnil\n"
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua51",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": false,
+      "originalOutput": "negative\tzero\tpositive\n",
+      "recoveredOutput": "negative\tzero\tpositive\tnil\n"
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua52",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": false,
+      "originalOutput": "negative\tzero\tpositive\n",
+      "recoveredOutput": "negative\tzero\tpositive\tnil\n"
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua53",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": false,
+      "originalOutput": "negative\tzero\tpositive\n",
+      "recoveredOutput": "negative\tzero\tpositive\tnil\n"
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "lua54",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "unluac",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": false,
+      "originalOutput": "15\t0\n",
+      "recoveredOutput": "5\t0\n"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "error": "Language engine failed (exit 1): /home/user/lunatic/engine/languages/luajit20: <temporary>/recovered.lua:6: attempt to perform arithmetic on global 'uv0' (a nil value)\nstack traceback:\n\t<temporary>/recovered.lua:6: in function 'slot1'\n\t<temporary>/recovered.lua:9: in main chunk\n\t[C]: at 0x55f77141c2d0\n"
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit20",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "syntaxValidated": false,
+      "selectedEngine": "LJD",
+      "error": "Recovered source rejected by the matching dialect compiler",
+      "validationError": "Language engine failed (exit 1): <temporary>/validation.lua:10: syntax error near 'print'"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "arithmetic",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "arithmetic",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "loops",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "loops",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": false,
+      "originalOutput": "15\t0\n",
+      "recoveredOutput": "5\t0\n"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "branches",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "branches",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "tables",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "tables",
+      "stripped": true,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "captures",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "captures",
+      "stripped": true,
+      "ok": false,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "error": "Language engine failed (exit 1): /home/user/lunatic/engine/languages/luajit: <temporary>/recovered.lua:6: attempt to perform arithmetic on global 'uv0' (a nil value)\nstack traceback:\n\t<temporary>/recovered.lua:6: in function 'slot1'\n\t<temporary>/recovered.lua:9: in main chunk\n\t[C]: at 0x565042b9f360\n"
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "side_effects",
+      "stripped": false,
+      "ok": true,
+      "syntaxValidated": true,
+      "selectedEngine": "LJD",
+      "sameObservableOutput": true
+    },
+    {
+      "dialect": "luajit21",
+      "fixture": "side_effects",
+      "stripped": true,
+      "ok": false,
+      "syntaxValidated": false,
+      "selectedEngine": "LJD",
+      "error": "Recovered source rejected by the matching dialect compiler",
+      "validationError": "Language engine failed (exit 1): <temporary>/validation.lua:10: syntax error near 'print'"
+    }
+  ]
+}
